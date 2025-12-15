@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+    <!-- Source folder for main code -->
+    <classpathentry kind="src" path="src"/>
+    <!-- Source folder for tests -->
+    <classpathentry kind="src" path="test"/>
+    <!-- JUnit 5 container -->
+    <classpathentry kind="con" path="org.eclipse.jdt.junit.JUNIT_CONTAINER/5"/>
+    <!-- JRE container - adjust JavaSE-21 to your version if needed -->
+    <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/
+    org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+        <attributes>
+            <attribute name="module" value="true"/>
+        </attributes>
+    </classpathentry>
+    <!-- Example library reference (remove if not needed) -->
+    <classpathentry kind="lib" path="lib/CSC217Collections.jar"/>
+    <!-- Where class files go -->
+    <classpathentry kind="output" path="bin"/>
+</classpath>
